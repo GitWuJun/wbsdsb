@@ -1,0 +1,3 @@
+# agent runtime artifacts —— 测试报告、修复日志、截图都是临时产物
+.agent/reports/*
+!.agent/reports/.gitkeep
